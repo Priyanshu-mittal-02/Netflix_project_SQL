@@ -109,6 +109,8 @@ Want to improve this project? Feel free to:
 - Fork the repo
 - Submit a pull request
 - Suggest new queries and business use cases
+- ---
+*Developed by **Priyanshu*** 🚀
 
 
 
